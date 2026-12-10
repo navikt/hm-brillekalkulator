@@ -29,7 +29,7 @@ func main() {
 			},
 		},
 		Proxy: proxy.Map{
-			"/api/": &proxy.Options{
+			"/api/kalkulator/": &proxy.Options{
 				Target:      os.Getenv("BRILLE_API_BASE_URL"),
 				StripPrefix: false,
 			},
